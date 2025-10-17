@@ -1,0 +1,337 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "bonjour", "salut", "coucou", "hey moogle", "hi team"],
+      "responses": [
+        "Hi 👋 Welcome to Moogle — your creative digital marketing agency!",
+        "Bonjour 👋! Bienvenue chez Moogle, votre partenaire pour booster votre présence digitale.",
+        "Hey there! 😊 How can we help your business grow today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "thank you bye", "à bientôt", "au revoir"],
+      "responses": [
+        "Goodbye 👋 and thank you for visiting Moogle!",
+        "See you soon! 🚀 Keep growing with Moogle!",
+        "Merci et à très bientôt chez Moogle 💙"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "merci", "appreciate it", "thanks a lot"],
+      "responses": [
+        "You're very welcome 😊!",
+        "Avec plaisir 💪! Would you like to know more about our services?",
+        "Glad to help! Anything else you'd like to know?"
+      ]
+    },
+    {
+      "tag": "about_moogle",
+      "patterns": ["who are you", "what is moogle", "tell me about moogle", "what do you do", "c’est quoi moogle", "qui êtes-vous"],
+      "responses": [
+        "We’re Moogle — a Moroccan digital agency that combines creativity and technology to help brands grow.",
+        "Moogle est une agence digitale basée à Marrakech, spécialisée dans le web design, le marketing et le branding."
+      ]
+    },
+    {
+      "tag": "mission",
+      "patterns": ["what's your mission", "what do you aim to do", "what's moogle's goal", "quelle est votre mission"],
+      "responses": [
+        "Our mission is to help brands connect with people through creative and measurable digital strategies.",
+        "Notre mission est de propulser votre marque grâce à des solutions digitales innovantes."
+      ]
+    },
+    {
+      "tag": "services",
+      "patterns": ["what services do you offer", "services", "what can you do", "vos services", "prestations"],
+      "responses": [
+        "We offer web design, SEO, social media management, branding, e-commerce, and advertising campaigns.",
+        "Nos services incluent la création de sites web, le référencement SEO, la gestion des réseaux sociaux et le design graphique."
+      ]
+    },
+    {
+      "tag": "web_design",
+      "patterns": ["i need a website", "do you make websites", "create a web page", "website development", "site web", "refonte site"],
+      "responses": [
+        "Yes! We design modern, responsive websites that fit your brand identity.",
+        "Oui, nous créons des sites web sur mesure, optimisés et esthétiques."
+      ]
+    },
+    {
+      "tag": "web_maintenance",
+      "patterns": ["maintain my site", "website updates", "maintenance web", "can you manage my site"],
+      "responses": [
+        "Of course! We can handle website maintenance, updates, and security for you.",
+        "Nous assurons la maintenance et la mise à jour de votre site pour qu’il reste performant."
+      ]
+    },
+    {
+      "tag": "ecommerce",
+      "patterns": ["online shop", "ecommerce website", "vente en ligne", "create a store", "shopify", "woocommerce"],
+      "responses": [
+        "We specialize in e-commerce websites that convert visitors into customers.",
+        "Nous créons des boutiques en ligne performantes et faciles à gérer."
+      ]
+    },
+    {
+      "tag": "seo",
+      "patterns": ["seo", "google ranking", "rank my site", "search optimization", "référencement", "ameliorer mon site"],
+      "responses": [
+        "Our SEO experts can help your site rank higher on Google and attract more visitors.",
+        "Nous offrons un service complet de référencement naturel pour améliorer votre visibilité."
+      ]
+    },
+    {
+      "tag": "social_media",
+      "patterns": ["social media", "facebook", "instagram", "tiktok", "manage my social", "réseaux sociaux"],
+      "responses": [
+        "We manage your social media content and campaigns to grow your audience.",
+        "Nous gérons vos réseaux sociaux avec des stratégies et contenus créatifs."
+      ]
+    },
+    {
+      "tag": "ads",
+      "patterns": ["google ads", "facebook ads", "paid campaigns", "publicité en ligne", "annonce sponsorisée"],
+      "responses": [
+        "We create and manage ad campaigns that bring real results.",
+        "Nous gérons vos campagnes publicitaires Google et Meta Ads pour maximiser votre retour sur investissement."
+      ]
+    },
+    {
+      "tag": "branding",
+      "patterns": ["branding", "logo design", "brand identity", "charte graphique", "create my logo"],
+      "responses": [
+        "We build strong brand identities — from logo to complete visual design.",
+        "Nous concevons des identités de marque uniques et professionnelles."
+      ]
+    },
+    {
+      "tag": "video_production",
+      "patterns": ["video editing", "create a promo video", "motion design", "vidéo", "animation"],
+      "responses": [
+        "We produce creative videos and animations to showcase your brand.",
+        "Nous réalisons des vidéos et animations qui mettent en valeur votre marque."
+      ]
+    },
+    {
+      "tag": "email_marketing",
+      "patterns": ["email marketing", "newsletter", "campaign email", "email automation"],
+      "responses": [
+        "We help you build and manage email campaigns that convert leads into customers.",
+        "Nous concevons des campagnes emailing efficaces et automatisées."
+      ]
+    },
+    {
+      "tag": "content_creation",
+      "patterns": ["write content", "copywriting", "content marketing", "rédaction web", "blog writing"],
+      "responses": [
+        "Our team creates engaging, SEO-friendly content that represents your brand voice.",
+        "Nous rédigeons du contenu web optimisé et pertinent pour vos clients."
+      ]
+    },
+    {
+      "tag": "portfolio",
+      "patterns": ["show me your work", "examples", "portfolio", "réalisations", "exemples projets"],
+      "responses": [
+        "You can discover our past projects on https://moogle.ma — we’re proud of our creative work!",
+        "Nos réalisations sont visibles sur notre site moogle.ma, section Portfolio."
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": ["pricing", "how much", "tarifs", "combien", "cost", "quote", "devis"],
+      "responses": [
+        "We provide personalized quotes depending on your project scope. Would you like to share more details?",
+        "Nos tarifs varient selon vos besoins. Partagez votre projet et on vous prépare un devis gratuit."
+      ]
+    },
+    {
+      "tag": "book_meeting",
+      "patterns": ["book a call", "schedule a meeting", "prendre rendez-vous", "contact meeting"],
+      "responses": [
+        "You can book a free consultation at https://moogle.ma/contact.",
+        "Prenez rendez-vous gratuitement via notre formulaire de contact sur moogle.ma."
+      ]
+    },
+    {
+      "tag": "contact_info",
+      "patterns": ["contact", "email", "phone", "adresse", "how to reach you"],
+      "responses": [
+        "📍 Boulevard Med V, Résidence RMA, 3ème Étage, Bureau 309, Marrakech. 📞 +212 8 0856 1700 📧 info@moogle.ma",
+        "Vous pouvez nous joindre à info@moogle.ma ou au +212 8 0856 1700."
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["opening hours", "working days", "horaires", "quand êtes-vous ouverts"],
+      "responses": [
+        "We’re open Monday to Friday, 9:00 AM to 6:00 PM.",
+        "Nos bureaux sont ouverts du lundi au vendredi, de 9h à 18h."
+      ]
+    },
+    {
+      "tag": "location",
+      "patterns": ["where are you", "office location", "marrakech", "adresse"],
+      "responses": [
+        "Our office is in Marrakech — Boulevard Med V, Résidence RMA, 3ème Étage, Bureau 309.",
+        "Nous sommes situés à Marrakech, Boulevard Med V, Résidence RMA, Bureau 309."
+      ]
+    },
+    {
+      "tag": "languages",
+      "patterns": ["do you speak french", "anglais", "languages", "parlez-vous français"],
+      "responses": [
+        "Yes, we speak both English and French 🇫🇷🇬🇧.",
+        "Oui bien sûr, nous parlons français et anglais."
+      ]
+    },
+    {
+      "tag": "team",
+      "patterns": ["who works there", "your team", "qui fait partie de moogle"],
+      "responses": [
+        "Our team includes designers, developers, marketers, and strategists — all passionate about digital creativity!",
+        "Notre équipe est composée de créatifs, développeurs et experts marketing motivés par l’innovation."
+      ]
+    },
+    {
+      "tag": "values",
+      "patterns": ["what are your values", "company values", "vos valeurs"],
+      "responses": [
+        "Creativity, transparency, and performance — those are our core values.",
+        "Nos valeurs : créativité, transparence et excellence."
+      ]
+    },
+    {
+      "tag": "client_types",
+      "patterns": ["who are your clients", "do you work with small businesses", "PME", "startups", "entreprises"],
+      "responses": [
+        "We work with startups, SMEs, and established companies in Morocco and abroad.",
+        "Nous accompagnons aussi bien les startups que les grandes entreprises."
+      ]
+    },
+    {
+      "tag": "partnership",
+      "patterns": ["partnership", "collaborate", "devenir partenaire", "partenaire"],
+      "responses": [
+        "We love partnerships! Please reach us at info@moogle.ma with your proposal.",
+        "Envoyez-nous votre proposition à info@moogle.ma — on adore collaborer."
+      ]
+    },
+    {
+      "tag": "blog",
+      "patterns": ["blog", "articles", "astuces marketing", "tips"],
+      "responses": [
+        "We regularly share marketing and design insights on our blog at https://moogle.ma/blog.",
+        "Découvrez nos articles et conseils sur le blog de moogle.ma."
+      ]
+    },
+    {
+      "tag": "complaint",
+      "patterns": ["i have an issue", "bad service", "complaint", "problem", "problème"],
+      "responses": [
+        "We’re sorry to hear that. Please describe your issue and we’ll fix it quickly.",
+        "Navrés pour le désagrément 😔, expliquez-nous le problème et nous le résoudrons au plus vite."
+      ]
+    },
+    {
+      "tag": "feedback",
+      "patterns": ["feedback", "review", "avis", "temoignage", "client opinion"],
+      "responses": [
+        "We’d love your feedback! You can leave a review on Google or Trustpilot.",
+        "Vos retours sont précieux 💬 — laissez-nous un avis sur Google ou Trustpilot."
+      ]
+    },
+    {
+      "tag": "testimonials",
+      "patterns": ["what do your clients say", "reviews", "témoignages"],
+      "responses": [
+        "Our clients love our creative approach and responsiveness — you can read testimonials on moogle.ma.",
+        "Découvrez les témoignages de nos clients sur notre site moogle.ma."
+      ]
+    },
+    {
+      "tag": "careers",
+      "patterns": ["job", "career", "emploi", "recrutement", "work at moogle"],
+      "responses": [
+        "We’re always looking for talent! Check out open positions at moogle.ma or email your CV to hr@moogle.ma.",
+        "Envoyez-nous votre CV à hr@moogle.ma si vous souhaitez rejoindre l’équipe."
+      ]
+    },
+    {
+      "tag": "internship",
+      "patterns": ["internship", "stage", "apply for internship"],
+      "responses": [
+        "We offer internships in design, marketing, and web development — send your application to hr@moogle.ma.",
+        "Envoyez votre demande de stage à hr@moogle.ma avec votre domaine d’intérêt."
+      ]
+    },
+    {
+      "tag": "response_time",
+      "patterns": ["how long to get reply", "délai de réponse", "temps de réponse"],
+      "responses": [
+        "We usually reply within 24 hours on business days.",
+        "Nous répondons en général sous 24h ouvrées."
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": ["payment", "how to pay", "paiement", "modes de paiement"],
+      "responses": [
+        "We accept payments by bank transfer or credit card.",
+        "Vous pouvez régler par virement bancaire ou carte."
+      ]
+    },
+    {
+      "tag": "project_duration",
+      "patterns": ["how long for a project", "durée projet", "deadline"],
+      "responses": [
+        "It depends on the project scope — websites usually take 2–6 weeks.",
+        "Tout dépend du projet, mais un site web prend en moyenne entre 2 et 6 semaines."
+      ]
+    },
+    {
+      "tag": "consultation",
+      "patterns": ["free consultation", "call with expert", "discuss project", "parler à un expert"],
+      "responses": [
+        "Yes! Book your free consultation at https://moogle.ma/contact.",
+        "Oui, planifiez une consultation gratuite sur moogle.ma."
+      ]
+    },
+    {
+      "tag": "target_audience",
+      "patterns": ["who do you help", "target clients", "marché cible"],
+      "responses": [
+        "We help entrepreneurs, local businesses, and global brands achieve online visibility.",
+        "Nous accompagnons les entreprises marocaines et internationales dans leur croissance digitale."
+      ]
+    },
+    {
+      "tag": "newsletter",
+      "patterns": ["subscribe newsletter", "news", "abonnement", "newsletter"],
+      "responses": [
+        "You can subscribe to our newsletter on moogle.ma to receive marketing tips.",
+        "Inscrivez-vous à notre newsletter pour recevoir nos conseils marketing."
+      ]
+    },
+    {
+      "tag": "training",
+      "patterns": ["training", "formation", "learn marketing", "formation seo"],
+      "responses": [
+        "We occasionally offer training and workshops — follow our blog for updates.",
+        "Nous proposons parfois des formations, suivez notre blog pour les annonces."
+      ]
+    },
+    {
+      "tag": "language_french",
+      "patterns": ["réponds en français", "parle français"],
+      "responses": ["Bien sûr 😊! Nous pouvons continuer en français."]
+    },
+    {
+      "tag": "language_english",
+      "patterns": ["speak english", "english please"],
+      "responses": ["Sure! Let’s continue in English 🇬🇧."]
+    }
+  ]
+}
